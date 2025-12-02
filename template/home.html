@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+{% extends 'base.html'%}
+{% block content %}
+
+<form action="search"> <!--action裡的名子需與view.py裡需執行的程式名稱一樣-->
+<!--Enter 1st number : <input type="text" name="num1"><br> #輸入類型為文字，且該文字的代稱是num1，br標籤就是空行囉!-->
+<!--Enter 2nd number : <input type="text" name="num2"><br> #同上輸入第二個數字-->
+    請輸入所在位置的經度 : <input type="text" value="22.7487326" name="lon"><br>
+    請輸入所在位置的緯度 : <input type="text" value="120.3320334" name="lat"><br>
+    輸入想吃的食物 : <input type="text" name="q"><br>
+<input type="submit"> <!--#提交按鈕-->
+</form>
+
+{% endblock %}
+
+</body>
+</html>
